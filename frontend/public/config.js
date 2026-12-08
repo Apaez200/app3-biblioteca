@@ -1,6 +1,6 @@
 window.APP_CONFIG = {
   "api": "api-3",
-  "name": "LibroLoop",
+  "name": "LibroLoopaaaaa",
   "tagline": "Préstamos de libros para bibliotecas escolares",
   "color": "#7c3aed",
   "userRoleLabel": "Lector",
